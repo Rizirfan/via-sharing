@@ -1,0 +1,5 @@
+{
+  "name": "LocalDrop AI",
+  "description": "Secure local file sharing powered by WebRTC and Gemini AI. Share files instantly between devices on the same network and analyze content with AI.",
+  "requestFramePermissions": []
+}
